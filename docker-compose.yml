@@ -1,0 +1,8 @@
+services:
+  triliumnext:
+    image: triliumnext/notes:v0.95.0
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./app-data:/home/node/trilium-data
